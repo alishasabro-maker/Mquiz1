@@ -14,7 +14,7 @@ We (me and my class) finished our new chapter "sequences and series" which was w
 (https://alishasabro-maker.github.io/Mquiz1/)
 
 ## Tools used
-html,
-css,
-js,
-Note: The background image is ai-generated
+html  
+css  
+js  
+Note: the background image used is ai-generated
