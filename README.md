@@ -7,7 +7,7 @@ We (me and my class) finished our new chapter "sequences and series" which was w
 This asks 10 mcqs and then tells your score at the end with a goofy line.  
 No score or info is saved or asked.
 
-# <img width="1326" height="605" alt="image" src="https://github.com/user-attachments/assets/a4ad4c17-6cb0-417c-b822-39af6f9ac01d" />
+<img width="996" height="473" alt="math" src="https://github.com/user-attachments/assets/45dc8b19-0569-4fa8-bb8b-755dd9724900" />
  This is checkpoint ><
  
  ## There is no need to install anything, this is a browser-based website
@@ -20,4 +20,4 @@ No score or info is saved or asked.
 html  
 css  
 js  
-Note: the background image used is ai-generated
+
